@@ -1,0 +1,36 @@
+# Data (절대 커밋 금지)
+data/raw/
+data/processed/
+data/simulations/results/
+data/reference/
+data/SEM-images/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup
+backup/
+*.backup
+*.bak
+
+# Obsidian
+notes/obsidian-vault/.obsidian/
+
+# Temporary
+*.tmp
+*.temp
